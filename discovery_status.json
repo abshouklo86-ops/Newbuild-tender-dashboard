@@ -1,11 +1,11 @@
 {
-  "last_attempt_utc": "2026-12-05T17:36:50.531257+00:00",
-  "candidate_count": 237,
+  "last_attempt_utc": "2026-12-06T17:33:02.528543+00:00",
+  "candidate_count": 235,
   "sources": [
     {
       "source": "مناقصات سوريا ودول الجوار",
-      "posts_parsed": 11,
-      "relevant_candidates": 10
+      "posts_parsed": 20,
+      "relevant_candidates": 15
     },
     {
       "source": "مناقصتك - Your Tender",
