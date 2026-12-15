@@ -1,9 +1,9 @@
 {
-  "checked_at_utc": "2026-12-14T00:27:48.460821+00:00",
+  "checked_at_utc": "2026-12-15T06:02:39.761917+00:00",
   "sources_configured": 4,
-  "sources_checked": 2,
-  "source_errors": 2,
-  "unverified_candidates": 6,
+  "sources_checked": 3,
+  "source_errors": 1,
+  "unverified_candidates": 5,
   "directory_total_expected": 281,
   "organizations_individually_monitored": 0,
   "full_coverage_verified": false,
@@ -20,16 +20,15 @@
       "name": "UNDP - Procurement notices",
       "url": "https://procurement-notices.undp.org/",
       "status": "checked",
-      "links_checked": 495,
-      "candidates": 6
+      "links_checked": 441,
+      "candidates": 5
     },
     {
       "name": "UNOPS - Business opportunities",
       "url": "https://www.unops.org/business-opportunities",
-      "status": "error",
-      "links_checked": 0,
-      "candidates": 0,
-      "error": "HTTP Error 403: Forbidden"
+      "status": "checked",
+      "links_checked": 187,
+      "candidates": 0
     },
     {
       "name": "UNICEF - Supplier opportunities",
