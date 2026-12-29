@@ -1,11 +1,11 @@
 {
-  "last_attempt_utc": "2026-12-28T19:35:39.477735+00:00",
-  "candidate_count": 258,
+  "last_attempt_utc": "2026-12-29T16:52:23.394782+00:00",
+  "candidate_count": 259,
   "sources": [
     {
       "source": "مناقصات سوريا ودول الجوار",
-      "posts_parsed": 13,
-      "relevant_candidates": 11
+      "posts_parsed": 19,
+      "relevant_candidates": 13
     },
     {
       "source": "مناقصتك - Your Tender",
@@ -14,8 +14,8 @@
     },
     {
       "source": "خطوة - المناقصات",
-      "posts_parsed": 19,
-      "relevant_candidates": 13
+      "posts_parsed": 20,
+      "relevant_candidates": 14
     }
   ],
   "warning": "These are unverified leads, not confirmed open tenders."
