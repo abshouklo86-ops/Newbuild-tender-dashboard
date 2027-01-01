@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-31T16:57:14.003169+00:00",
+  "checked_at_utc": "2027-01-01T17:04:20.249297+00:00",
   "sources_configured": 4,
   "sources_checked": 3,
   "source_errors": 1,
@@ -20,7 +20,7 @@
       "name": "UNDP - Procurement notices",
       "url": "https://procurement-notices.undp.org/",
       "status": "checked",
-      "links_checked": 309,
+      "links_checked": 307,
       "candidates": 7
     },
     {
